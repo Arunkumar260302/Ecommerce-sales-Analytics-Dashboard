@@ -32,3 +32,11 @@ To analyze e-commerce sales data, identify business trends, evaluate profitabili
 - Power BI Dashboard (.pbix)
 - Dashboard PDF
 - Dashboard Screenshot
+
+- ## Dashboard Preview
+
+![Ecommerce Dashboard](Ecommerce%20dashboard.png)
+
+## Dashboard Report
+
+[View Dashboard PDF](ecommerce%20(1).pdf)
